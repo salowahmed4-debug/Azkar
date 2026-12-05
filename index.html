@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>فضل الذكر</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"
+        <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#065f46">>
 </head>
 
 <body>
@@ -88,9 +90,9 @@
     <div class="desktop-block">
         هذا الموقع مخصص للهواتف فقط , يرجى فتحه من الهاتف
     </div>
-    <script>
-
-    </script>
+<script>
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
+</script>
 </body>
 
 </html>
